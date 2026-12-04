@@ -68,3 +68,9 @@ print(result.errors)                 # ('Invalid check digits: expected 91, got 
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+## Related Projects
+
+- [isin-validator](https://github.com/dmitrenkoivan/isin-validator) — Python library & CLI for ISO 6166 ISIN validation
+- [iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts) — Minimal IBAN validators in 8 languages (all countries + per-country)
+- [isin-validation-scripts](https://github.com/dmitrenkoivan/isin-validation-scripts) — Single-file ISIN validators in 8 languages (Python, JS, HTML, PHP, C#, C++, Java, VBA)
