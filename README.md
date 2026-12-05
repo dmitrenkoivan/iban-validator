@@ -75,3 +75,7 @@ python3 -m unittest discover -s tests -v
 - [isin-enricher](https://github.com/dmitrenkoivan/isin-enricher) — Live ISIN enrichment via OpenFIGI & GLEIF APIs (no local database)
 - [iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts) — Minimal IBAN validators in 8 languages (all countries + per-country)
 - [isin-validation-scripts](https://github.com/dmitrenkoivan/isin-validation-scripts) — Single-file ISIN validators in 8 languages (Python, JS, HTML, PHP, C#, C++, Java, VBA)
+
+## License & Legal Notice
+
+Released under the [MIT License](./LICENSE). Implements the public ISO 13616 / ISO 7064 (Mod 97-10) algorithm and public country-length metadata without redistributing any proprietary SWIFT directories. Provided as-is for engineering and reference use.
