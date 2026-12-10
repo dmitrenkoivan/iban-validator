@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/iban-validator)
+# SPDX-License-Identifier: Apache-2.0
 """Entry point for `python -m iban_validator`."""
 
 import sys

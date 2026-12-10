@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/iban-validator)
+# SPDX-License-Identifier: Apache-2.0
 """Command-line interface for validating IBANs."""
 
 from __future__ import annotations

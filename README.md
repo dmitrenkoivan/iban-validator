@@ -81,4 +81,4 @@ python3 -m unittest discover -s tests -v
 
 ## License & Legal Notice
 
-Released under the [MIT License](./LICENSE). Implements the public ISO 13616 / ISO 7064 (Mod 97-10) algorithm and public country-length metadata without redistributing any proprietary SWIFT directories. Provided as-is for engineering and reference use.
+Released under the [Apache-2.0 License](./LICENSE) (see [NOTICE](./NOTICE) for required attribution to Ivan Dmytrenko and this repository). Implements the public ISO 13616 / ISO 7064 (Mod 97-10) algorithm and public country-length metadata without redistributing any proprietary SWIFT directories. Provided as-is for engineering and reference use.

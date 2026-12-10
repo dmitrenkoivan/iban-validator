@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/iban-validator)
+# SPDX-License-Identifier: Apache-2.0
 """Core ISO 13616 IBAN validation and ISO 7064 Mod 97-10 calculation."""
 
 from __future__ import annotations
